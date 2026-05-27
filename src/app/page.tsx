@@ -75,11 +75,11 @@ export default function LandingPage() {
           text: "Investment Opportunities",          href: "#investment-partnership"},
       ]}
       buttonAnimation="slide-up"
-      videoSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg"
+      videoSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=1"
       imageAlt="Cinematic desert view of AlUla"
       videoAriaLabel="Cinematic desert video of AlUla showcasing heritage and future"
       showDimOverlay={true}
-      imageSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=2"
     />
   </div>
 
