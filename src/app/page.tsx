@@ -103,11 +103,11 @@ export default function LandingPage() {
         },
       ]}
       buttonAnimation="slide-up"
-      videoSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg"
+      videoSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=1"
       imageAlt="Cinematic desert view of AlUla"
       videoAriaLabel="Cinematic desert video of AlUla showcasing heritage and future"
       showDimOverlay={true}
-      imageSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=2"
     />
   </div>
 
@@ -121,7 +121,7 @@ export default function LandingPage() {
       description="Founded in 2017, the Royal Commission for AlUla is the driving force behind the visionary transformation of AlUla into a world-class cultural, heritage, and tourism destination."
       subdescription="Aligned with Saudi Vision 2030, our mission is to preserve AlUla's rich heritage, foster sustainable growth, and create unparalleled experiences that inspire and connect the world."
       icon={Building}
-      imageSrc="http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg?_wi=1"
       imageAlt="Conceptual image showing Vision 2030 blueprint and futuristic city planning"
       mediaAnimation="slide-up"
     />
@@ -191,7 +191,7 @@ export default function LandingPage() {
               imageAlt: "AlUla Old Town historic alleyway",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=3",
           imageAlt: "hegra ancient tomb facade desert",
         },
         {
@@ -199,7 +199,7 @@ export default function LandingPage() {
           description: "Ongoing excavations reveal new insights into ancient civilizations, continuously enriching our understanding of human history.",
           bentoComponent: "reveal-icon",
           icon: Mountain,
-          imageSrc: "http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg?_wi=2",
           imageAlt: "hegra ancient tomb facade desert",
         },
         {
@@ -207,7 +207,7 @@ export default function LandingPage() {
           description: "Utilizing cutting-edge technology for 3D mapping, scanning, and virtual experiences to safeguard and share AlUla's heritage globally.",
           bentoComponent: "reveal-icon",
           icon: Globe,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-white-hotel-egypt-eastern-style-resort-with-nice-big-pool-pretty-girl-model-wearing-black-swimsuit-posing-middle-pool-vacation-holiday-summertime_197531-3135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-white-hotel-egypt-eastern-style-resort-with-nice-big-pool-pretty-girl-model-wearing-black-swimsuit-posing-middle-pool-vacation-holiday-summertime_197531-3135.jpg?_wi=1",
           imageAlt: "hegra ancient tomb facade desert",
         },
       ]}
@@ -230,7 +230,7 @@ export default function LandingPage() {
           id: "p1",
           name: "Aman Resort AlUla",
           price: "Exclusive",
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-white-hotel-egypt-eastern-style-resort-with-nice-big-pool-pretty-girl-model-wearing-black-swimsuit-posing-middle-pool-vacation-holiday-summertime_197531-3135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-white-hotel-egypt-eastern-style-resort-with-nice-big-pool-pretty-girl-model-wearing-black-swimsuit-posing-middle-pool-vacation-holiday-summertime_197531-3135.jpg?_wi=2",
           imageAlt: "Aman Resort AlUla luxury pool in desert",
         },
         {
@@ -294,7 +294,7 @@ export default function LandingPage() {
           description: "Integrating cutting-edge technology for efficient resource management and an elevated urban experience.",
           bentoComponent: "reveal-icon",
           icon: Building2,
-          imageSrc: "http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/date-palms-oasis-sahara-desert_268835-1300.jpg?_wi=4",
           imageAlt: "sharaan nature reserve landscape aerial",
         },
         {
@@ -302,7 +302,7 @@ export default function LandingPage() {
           description: "Promoting EV transportation and smart transit solutions to minimize environmental impact.",
           bentoComponent: "reveal-icon",
           icon: Car,
-          imageSrc: "http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hackers-exploiting-network-backdoors_482257-82201.jpg?_wi=3",
           imageAlt: "sharaan nature reserve landscape aerial",
         },
       ]}
